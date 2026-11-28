@@ -47,7 +47,7 @@ Colaboro principalmente en el **desarrollo y mantenimiento de la plataforma**, a
 Además de resolver CTFs, disfruto creando mis propios laboratorios y máquinas vulnerables:
 
 - [**Runners**](https://labs.thehackerslabs.com/machines/76)
-- [**Phantom Robotics**](https://labs.thehackerslabs.com/machines/76)
+- [**Phantom Robotics**](https://labs.thehackerslabs.com/machines/190)
 - [**Black Gold**](https://labs.thehackerslabs.com/machines/9)
 - [**Café**](https://labs.thehackerslabs.com/machines/112)
 - [**El Cliente**](https://labs.thehackerslabs.com/machines/32)
